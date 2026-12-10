@@ -1,22 +1,23 @@
-# AI Resume Analyzer
+# Personal Expense Tracker
 
-An AI-powered application that analyzes resumes and compares
-them with job descriptions.
+A personal finance management application built using Python.
 
 ## Planned Features
 
-- Resume PDF text extraction
-- Resume and job description matching
-- Skill gap identification
-- AI-powered recommendations
-- Interactive Streamlit dashboard
+- Track income and expenses
+- Categorize transactions
+- Monthly spending analysis
+- Interactive dashboard
+- Budget management
+- CSV report generation
 
-## Technologies
+## Technology Stack
 
 - Python
-- Natural Language Processing (NLP)
-- Generative AI
 - Streamlit
+- SQLite
+- Pandas
+- Plotly
 
 ## Project Status
 
