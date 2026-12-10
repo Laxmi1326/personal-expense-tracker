@@ -1,0 +1,110 @@
+
+description,category
+Ordered pizza from Zomato,Food
+Ordered burger from Swiggy,Food
+Bought vegetables from market,Food
+Lunch at restaurant,Food
+Dinner with friends,Food
+Purchased milk and bread,Food
+Ordered biryani,Food
+Bought groceries,Food
+Coffee at Starbucks,Food
+Breakfast at cafe,Food
+Purchased fruits,Food
+Ordered sandwich,Food
+Booked Uber cab,Travel
+Booked Ola taxi,Travel
+Purchased train ticket,Travel
+Bus ticket to Pune,Travel
+Metro card recharge,Travel
+Petrol for bike,Travel
+Booked flight ticket,Travel
+Paid auto rickshaw fare,Travel
+Diesel for car,Travel
+Paid toll charges,Travel
+Railway pass renewal,Travel
+Taxi fare to airport,Travel
+Purchased clothes from Myntra,Shopping
+Bought shoes from Amazon,Shopping
+Purchased handbag,Shopping
+Bought new jeans,Shopping
+Ordered mobile phone,Shopping
+Purchased watch,Shopping
+Bought cosmetics,Shopping
+Purchased sunglasses,Shopping
+Ordered dress online,Shopping
+Bought headphones,Shopping
+Purchased laptop bag,Shopping
+Bought jewellery,Shopping
+Paid college fees,Education
+Purchased Udemy course,Education
+Bought textbooks,Education
+Paid tuition fees,Education
+Purchased online course,Education
+Paid examination fees,Education
+Bought study materials,Education
+Purchased notebooks,Education
+Paid coaching fees,Education
+Registered for workshop,Education
+Paid library fees,Education
+Purchased Python course,Education
+Paid electricity bill,Bills
+Paid water bill,Bills
+Mobile recharge,Bills
+Paid internet bill,Bills
+Paid gas bill,Bills
+Paid broadband charges,Bills
+Paid telephone bill,Bills
+Paid DTH recharge,Bills
+Paid utility charges,Bills
+Paid WiFi bill,Bills
+Paid postpaid mobile bill,Bills
+Paid society maintenance,Bills
+Purchased medicines,Health
+Doctor consultation fees,Health
+Paid hospital bill,Health
+Blood test charges,Health
+Dental treatment,Health
+Purchased vitamins,Health
+Paid medical checkup,Health
+Visited pharmacy,Health
+Eye checkup fees,Health
+Paid physiotherapy charges,Health
+Purchased medical supplies,Health
+Paid diagnostic test fees,Health
+Booked movie tickets,Entertainment
+Netflix subscription,Entertainment
+Amazon Prime subscription,Entertainment
+Spotify premium,Entertainment
+Purchased video game,Entertainment
+Visited amusement park,Entertainment
+Booked concert tickets,Entertainment
+Paid gaming subscription,Entertainment
+Purchased cinema tickets,Entertainment
+Visited water park,Entertainment
+YouTube premium subscription,Entertainment
+Booked comedy show,Entertainment
+Paid monthly house rent,Rent
+Paid apartment rent,Rent
+Paid hostel rent,Rent
+Paid room rent,Rent
+Paid flat rent,Rent
+Paid accommodation rent,Rent
+Monthly rental payment,Rent
+Paid PG rent,Rent
+Paid office rent,Rent
+Paid rental charges,Rent
+Paid housing rent,Rent
+Paid shop rent,Rent
+Donated money to charity,Other
+Purchased birthday gift,Other
+Paid bank charges,Other
+Donated to NGO,Other
+Paid miscellaneous charges,Other
+Purchased greeting card,Other
+Paid courier charges,Other
+Sent gift to friend,Other
+Paid service charges,Other
+Paid document charges,Other
+Paid registration charges,Other
+Donated to animal shelter,Other
